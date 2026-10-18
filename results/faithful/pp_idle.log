@@ -1,0 +1,3 @@
+Monitoring simulation with http://localhost:40679
+>>> idle control written to /tmp/claude-1000/-home-sari-ENCS5300/7f3da3d6-8b28-41a2-8bec-323a88d5447b/scratchpad/runs/idle.csv (expect all zero)
+time=0.34s

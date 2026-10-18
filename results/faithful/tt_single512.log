@@ -1,0 +1,3 @@
+Monitoring simulation with http://localhost:34791
+>>> L2TLB evict: valid=0 invalid=4 crossPID=0 subFill=527  (sets=256 ways=8)
+time=77.84s

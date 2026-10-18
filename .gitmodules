@@ -1,0 +1,8 @@
+[submodule "akita"]
+	path = akita
+	url = https://github.com/sarimurad/akita.git
+	branch = phaseTwo
+[submodule "mgpusim"]
+	path = mgpusim
+	url = https://github.com/sarimurad/mgpusim.git
+	branch = phaseTwo

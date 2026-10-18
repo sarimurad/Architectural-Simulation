@@ -1,0 +1,5 @@
+Monitoring simulation with http://localhost:41935
+>>> L2TLB evict: valid=10 invalid=0 crossPID=10 subFill=2073  (sets=256 ways=8)
+>>> rekeys=16  raw-contention=10  recoverable=0.6
+>>> L2 evictValid=10 crossPID=10 subFill=2073
+time=1038.51s
