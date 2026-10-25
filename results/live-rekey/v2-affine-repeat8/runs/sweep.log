@@ -1,0 +1,29 @@
+2026-10-25 09:42:57 sweep: victim 1024x1024x1024 repeat=8 ks=(1 2 4 8 16 32 64) parallel=3
+2026-10-25 09:42:57 start idle: -idle
+2026-10-25 09:42:57 start static: -rekey-every=0
+2026-10-25 09:42:57 start k1: -rekey-every=1
+2026-10-25 09:42:58 done  idle: >>> rounds=1 active=0 rotations=0 raw_total=0 victim_fills=0 victim_walks=0 flushed=0 accounting_match=true sim_time=0.000000s
+2026-10-25 09:42:58 start k2: -rekey-every=2
+2026-10-25 12:48:19 done  k2: >>> rounds=76 active=74 rotations=37 raw_total=36188 victim_fills=36188 victim_walks=36188 flushed=250 accounting_match=true sim_time=0.013676s
+2026-10-25 12:48:19 start k4: -rekey-every=4
+2026-10-25 12:48:28 done  static: >>> rounds=75 active=73 rotations=0 raw_total=2104 victim_fills=2104 victim_walks=2104 flushed=0 accounting_match=true sim_time=0.013371s
+2026-10-25 12:48:28 start k8: -rekey-every=8
+2026-10-25 12:48:28 done  k1: >>> rounds=79 active=77 rotations=77 raw_total=50009 victim_fills=50009 victim_walks=50009 flushed=427 accounting_match=true sim_time=0.014197s
+2026-10-25 12:48:28 start k16: -rekey-every=16
+2026-10-25 15:41:26 done  k16: >>> rounds=75 active=73 rotations=4 raw_total=10426 victim_fills=10426 victim_walks=10426 flushed=40 accounting_match=true sim_time=0.013513s
+2026-10-25 15:41:26 start k32: -rekey-every=32
+2026-10-25 15:41:51 done  k4: >>> rounds=76 active=74 rotations=18 raw_total=28072 victim_fills=28072 victim_walks=28072 flushed=152 accounting_match=true sim_time=0.013678s
+2026-10-25 15:41:51 start k64: -rekey-every=64
+2026-10-25 15:43:54 done  k8: >>> rounds=75 active=73 rotations=9 raw_total=18493 victim_fills=18493 victim_walks=18493 flushed=89 accounting_match=true sim_time=0.013515s
+2026-10-25 19:41:27 done  k32: >>> rounds=75 active=73 rotations=2 raw_total=6266 victim_fills=6266 victim_walks=6266 flushed=20 accounting_match=true sim_time=0.013502s
+2026-10-25 19:41:32 done  k64: >>> rounds=75 active=73 rotations=1 raw_total=4185 victim_fills=4185 victim_walks=4185 flushed=10 accounting_match=true sim_time=0.013374s
+ rekey_every  rounds  active_rounds  rotations  raw_total_fills  aligned_recovery_fills  aligned_share  fingerprint_cosine  nonzero_sets  victim_walks  extra_walks_pct  sim_time_s  sim_time_change_pct  flushed_entries  L2_crossPID
+           0      75             73          0             2104                1.000000       1.000000            1.000000            10          2104         0.000000    0.013371             0.000000                0            0
+           1      79             77         77            50009                1.360266       0.057230            0.148688           211         50009      2276.853612    0.014197             6.180063              427            0
+           2      76             74         37            36188                0.787072       0.045761            0.102242           156         36188      1619.961977    0.013676             2.283037              250            0
+           4      76             74         18            28072                1.155894       0.086634            0.223433           117         28072      1234.220532    0.013678             2.296903              152            0
+           8      75             73          9            18493                1.446293       0.164549            0.374580            82         18493       778.944867    0.013515             1.075958               89            0
+          16      75             73          4            10426                1.234791       0.249185            0.495890            47         10426       395.532319    0.013513             1.065787               40            0
+          32      75             73          2             6266                0.994297       0.333865            0.577296            30          6266       197.813688    0.013502             0.978912               20            0
+          64      75             73          1             4185                1.000000       0.502748            0.707316            20          4185        98.906844    0.013374             0.019879               10            0
+checks: 30 pass, 0 fail; missing: none

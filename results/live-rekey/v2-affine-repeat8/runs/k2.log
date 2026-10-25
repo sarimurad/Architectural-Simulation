@@ -1,0 +1,8 @@
+Monitoring simulation with http://localhost:35661
+>>> rounds=76 active=74 rotations=37 raw_total=36188 victim_fills=36188 victim_walks=36188 flushed=250 accounting_match=true sim_time=0.013676s
+>>> L2 evictValid=0 crossPID=0 subFill=35938
+>>> L2TLB evict: valid=0 invalid=250 crossPID=0 subFill=35938  (sets=256 ways=8)
+
+real	185m21.243s
+user	192m23.430s
+sys	1m11.052s

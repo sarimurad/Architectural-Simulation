@@ -36,7 +36,7 @@ checks: [analysis/liverekey_results.md](analysis/liverekey_results.md).
 |---|---|
 | `go test ./mem/vm/tlb/...` (incl. Ginkgo suite) | PASS |
 | Idle control matrix all zero | PASS (real run; the TLB never ticks, so 1 zero row) |
-| Static run reproduces Table 7.3 (`raw-contention=10`) | PASS for Chapter 7 `primeprobe` on the patched Akita ([baseline/vic1024.log](baseline/vic1024.log)). Not applicable to `liverekey`: its `raw_total` is victim fills |
+| Static run reproduces Table 7.3 (`raw-contention=10`) | PASS for Chapter 7 `primeprobe` on the patched Akita ([baseline/vic1024.log](../baseline/vic1024.log)). Not applicable to `liverekey`: its `raw_total` is victim fills |
 | Per-round accounting | PASS: row sums equal the victim's total fills in every run. Cross-PID check not applicable (no attacker tenant) |
 | Rotations = floor(active rounds / k) | PASS, all runs |
 | Flushed entries > 0 at every re-key | PASS, all runs |
