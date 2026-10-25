@@ -9,7 +9,8 @@ ENCS5300/
 ├── run_experiments.sh     # runs every experiment and saves the logs to results/
 └── results/               # logs from the verification run (October 2026)
     ├── faithful/          # current branch: GF(2) hash, 64 KB pages, 1 MB regions
-    └── page-granular/     # older commits: modulo index, 4 KB pages
+    ├── page-granular/     # older commits: modulo index, 4 KB pages
+    └── live-rekey/        # live key rotation sweep (live-rekey branches), see its README
 ```
 
 | Repo | Branch | Based on | Our fork | Original authors |

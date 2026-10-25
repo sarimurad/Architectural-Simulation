@@ -1,0 +1,23 @@
+{
+  "rounds": 12,
+  "full_rounds": 12,
+  "active_rounds": 10,
+  "rekey_every": 4,
+  "rotations": 2,
+  "raw_total": 3528,
+  "flushed_entries": 15,
+  "victim_fills": 3528,
+  "victim_walks": 3528,
+  "total_walks": 3528,
+  "sim_time_s": 0.002172569,
+  "victim_pid": 1,
+  "idle": false,
+  "seed": 1234,
+  "round_cycles": 177984,
+  "capped_by_max_rounds": false,
+  "accounting_match": true,
+  "measurement": "hypervisor-side victim fills by set; no attacker probe",
+  "L2_evictValid": 0,
+  "L2_crossPID": 0,
+  "L2_subFill": 3505
+}

@@ -1,0 +1,25 @@
+2026-10-23 22:56:09 start idle: -idle
+2026-10-23 22:56:09 done  idle: >>> rounds=1 active=0 rotations=0 raw_total=0 victim_fills=0 victim_walks=0 flushed=0 accounting_match=true sim_time=0.000000s
+2026-10-23 22:56:09 start static: -rekey-every=0
+2026-10-23 23:14:09 done  static: >>> rounds=11 active=9 rotations=0 raw_total=2083 victim_fills=2083 victim_walks=2083 flushed=0 accounting_match=true sim_time=0.002134s
+2026-10-23 23:14:09 start k1: -rekey-every=1
+2026-10-23 23:30:54 done  k1: >>> rounds=12 active=10 rotations=10 raw_total=6257 victim_fills=6257 victim_walks=6257 flushed=54 accounting_match=true sim_time=0.002187s
+2026-10-23 23:30:54 start k2: -rekey-every=2
+2026-10-23 23:47:13 done  k2: >>> rounds=11 active=9 rotations=4 raw_total=4589 victim_fills=4589 victim_walks=4589 flushed=25 accounting_match=true sim_time=0.002128s
+2026-10-23 23:47:13 start k4: -rekey-every=4
+2026-10-24 00:02:22 done  k4: >>> rounds=12 active=10 rotations=2 raw_total=3528 victim_fills=3528 victim_walks=3528 flushed=15 accounting_match=true sim_time=0.002173s
+2026-10-24 00:02:22 start k8: -rekey-every=8
+2026-10-24 00:17:37 done  k8: >>> rounds=11 active=9 rotations=1 raw_total=2903 victim_fills=2903 victim_walks=2903 flushed=10 accounting_match=true sim_time=0.002142s
+2026-10-24 00:17:37 start k16: -rekey-every=16
+2026-10-24 00:32:46 done  k16: >>> rounds=11 active=9 rotations=0 raw_total=2083 victim_fills=2083 victim_walks=2083 flushed=0 accounting_match=true sim_time=0.002134s
+2026-10-24 00:32:46 start k32: -rekey-every=32
+2026-10-24 00:48:06 done  k32: >>> rounds=11 active=9 rotations=0 raw_total=2083 victim_fills=2083 victim_walks=2083 flushed=0 accounting_match=true sim_time=0.002134s
+ rekey_every  rounds  active_rounds  rotations  raw_total_fills  aligned_recovery_fills  fingerprint_cosine  nonzero_sets  victim_walks  extra_walks_pct  sim_time_s  sim_time_change_pct  flushed_entries  L2_crossPID
+           0      11              9          0             2083                1.000000            1.000000            10          2083         0.000000    0.002134             0.000000                0            0
+           1      12             10         10             6257                0.364378            0.065846            43          6257       200.384061    0.002187             2.496728               54            0
+           2      11              9          4             4589                0.376860            0.215331            25          4589       120.307249    0.002128            -0.286588               25            0
+           4      12             10          2             3528                0.533365            0.363519            20          3528        69.371099    0.002173             1.803875               15            0
+           8      11              9          1             2903                1.085934            0.860016            15          2903        39.366299    0.002142             0.389303               10            0
+          16      11              9          0             2083                1.000000            1.000000            10          2083         0.000000    0.002134             0.000000                0            0
+          32      11              9          0             2083                1.000000            1.000000            10          2083         0.000000    0.002134             0.000000                0            0
+checks: 20 pass, 0 fail; missing: none
