@@ -1,0 +1,10 @@
+run_type,rekey_every,repetitions,mean_probe_contention,std_probe_contention,mean_nonzero_sets,mean_cross_pid_evictions,mean_probe_to_cross_pid_ratio,all_checks_pass
+idle,,1,0.0,,0.0,0.0,,True
+rekeyed,1.0,1,427.0,,211.0,427.0,1.0,True
+rekeyed,2.0,1,439.0,,160.0,368.0,1.1929347826086956,True
+rekeyed,4.0,1,428.0,,115.0,400.0,1.07,True
+rekeyed,8.0,1,441.0,,85.0,432.0,1.0208333333333333,True
+rekeyed,16.0,1,428.0,,47.0,426.0,1.0046948356807512,True
+rekeyed,32.0,1,427.0,,30.0,427.0,1.0,True
+rekeyed,64.0,1,427.0,,20.0,427.0,1.0,True
+static,0.0,1,427.0,,10.0,427.0,1.0,True

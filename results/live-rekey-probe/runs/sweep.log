@@ -1,0 +1,29 @@
+2026-10-28 01:25:21 start idle_r00: -idle
+2026-10-28 01:25:21 start static_r01: -rekey-every=0
+2026-10-28 01:25:21 start k1_r01: -rekey-every=1
+2026-10-28 01:25:21 start k2_r01: -rekey-every=2
+2026-10-28 01:25:21 done  idle_r00: >>> rounds=1 active=0 rotations=0 raw_total=0 victim_fills=0 victim_walks=0 flushed=0 accounting_match=true sim_time=0.000000s
+2026-10-28 01:25:21 start k4_r01: -rekey-every=4
+2026-10-28 05:02:44 done  k4_r01: >>> rounds=78 active=76 rotations=19 raw_total=428 victim_fills=48053 victim_walks=48053 flushed=106 accounting_match=true sim_time=0.014000s
+2026-10-28 05:03:06 done  static_r01: >>> rounds=79 active=77 rotations=0 raw_total=427 victim_fills=50009 victim_walks=50009 flushed=0 accounting_match=true sim_time=0.014197s
+2026-10-28 05:03:06 start k8_r01: -rekey-every=8
+2026-10-28 05:03:51 done  k2_r01: >>> rounds=78 active=75 rotations=37 raw_total=439 victim_fills=44883 victim_walks=44883 flushed=226 accounting_match=true sim_time=0.013891s
+2026-10-28 05:04:02 done  k1_r01: >>> rounds=79 active=77 rotations=77 raw_total=427 victim_fills=50009 victim_walks=50009 flushed=427 accounting_match=true sim_time=0.014197s
+2026-10-28 05:04:02 start k16_r01: -rekey-every=16
+2026-10-28 05:04:02 start k32_r01: -rekey-every=32
+2026-10-28 05:04:02 start k64_r01: -rekey-every=64
+2026-10-28 08:42:54 done  k16_r01: >>> rounds=80 active=77 rotations=4 raw_total=428 victim_fills=49357 victim_walks=49357 flushed=29 accounting_match=true sim_time=0.014240s
+2026-10-28 08:43:26 done  k64_r01: >>> rounds=79 active=77 rotations=1 raw_total=427 victim_fills=50009 victim_walks=50009 flushed=9 accounting_match=true sim_time=0.014197s
+2026-10-28 08:43:30 done  k32_r01: >>> rounds=79 active=77 rotations=2 raw_total=427 victim_fills=50009 victim_walks=50009 flushed=13 accounting_match=true sim_time=0.014197s
+2026-10-28 08:45:40 done  k8_r01: >>> rounds=81 active=79 rotations=9 raw_total=441 victim_fills=50820 victim_walks=50820 flushed=58 accounting_match=true sim_time=0.014596s
+run_type  rekey_every  repetitions  mean_probe_contention  std_probe_contention  mean_nonzero_sets  mean_cross_pid_evictions  mean_probe_to_cross_pid_ratio  all_checks_pass
+    idle          NaN            1                    0.0                   NaN                0.0                       0.0                            NaN             True
+ rekeyed          1.0            1                  427.0                   NaN              211.0                     427.0                       1.000000             True
+ rekeyed          2.0            1                  439.0                   NaN              160.0                     368.0                       1.192935             True
+ rekeyed          4.0            1                  428.0                   NaN              115.0                     400.0                       1.070000             True
+ rekeyed          8.0            1                  441.0                   NaN               85.0                     432.0                       1.020833             True
+ rekeyed         16.0            1                  428.0                   NaN               47.0                     426.0                       1.004695             True
+ rekeyed         32.0            1                  427.0                   NaN               30.0                     427.0                       1.000000             True
+ rekeyed         64.0            1                  427.0                   NaN               20.0                     427.0                       1.000000             True
+  static          0.0            1                  427.0                   NaN               10.0                     427.0                       1.000000             True
+checks: 9/9 runs pass; failures: none

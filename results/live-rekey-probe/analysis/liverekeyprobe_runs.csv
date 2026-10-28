@@ -1,0 +1,10 @@
+run,rekey_every,run_type,rounds,active_rounds,rotations,probe_contention,nonzero_sets,victim_fills,cross_pid_evictions,probe_to_cross_pid_ratio,walks,sim_time_s,all_checks_pass,deterministic_repeat
+static_r01,0.0,static,79,77,0,427,10,50009,427,1.0,50009,0.014197297,True,
+k1_r01,1.0,rekeyed,79,77,77,427,211,50009,427,1.0,50009,0.014197297,True,
+k2_r01,2.0,rekeyed,78,75,37,439,160,44883,368,1.1929347826086956,44883,0.013891337,True,
+k4_r01,4.0,rekeyed,78,76,19,428,115,48053,400,1.07,48053,0.014000421,True,
+k8_r01,8.0,rekeyed,81,79,9,441,85,50820,432,1.0208333333333333,50820,0.014595791,True,
+k16_r01,16.0,rekeyed,80,77,4,428,47,49357,426,1.0046948356807512,49357,0.014240457,True,
+k32_r01,32.0,rekeyed,79,77,2,427,30,50009,427,1.0,50009,0.014197297,True,
+k64_r01,64.0,rekeyed,79,77,1,427,20,50009,427,1.0,50009,0.014197297,True,
+idle_r00,,idle,1,0,0,0,0,0,0,,0,0.0,True,
