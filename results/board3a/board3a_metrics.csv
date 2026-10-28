@@ -1,0 +1,13 @@
+benign_set,benign_view,attacker,n_benign,n_attack,auc,tpr_at_5fpr,fpr_at_op,thr_at_op,tpr_at_poc_thr,fpr_at_poc_thr,latency_median_step5,latency_median_step1,latency_max_step1,never_alarmed
+primary,raw,"access, A=0 (headline)",19,8,1.0,1.0,0.0,0.5,1.0,0.0,5.0,1.0,1,0
+primary,raw,"access, A=1",19,8,1.0,1.0,0.0,0.65,1.0,0.0,5.0,1.0,1,0
+primary,raw,"fills, A=0 (sensitivity)",19,8,1.0,1.0,0.0,0.3888,0.25,0.0,10.0,8.0,8,0
+primary,steered,"access, A=0 (headline)",19,8,1.0,1.0,0.0,0.5,1.0,0.0,5.0,1.0,1,0
+primary,steered,"access, A=1",19,8,1.0,1.0,0.0,0.65,1.0,0.0,5.0,1.0,1,0
+primary,steered,"fills, A=0 (sensitivity)",19,8,1.0,1.0,0.0,0.3888,0.25,0.0,10.0,8.0,8,0
+all,raw,"access, A=0 (headline)",26,8,1.0,1.0,0.0,0.5,1.0,0.2692,5.0,1.0,1,0
+all,raw,"access, A=1",26,8,1.0,1.0,0.0,0.65,1.0,0.2692,5.0,1.0,1,0
+all,raw,"fills, A=0 (sensitivity)",26,8,0.7308,0.0,0.0,inf,0.25,0.2692,10.0,8.0,8,0
+all,steered,"access, A=0 (headline)",26,8,1.0,1.0,0.0,0.5,1.0,0.2692,5.0,1.0,1,0
+all,steered,"access, A=1",26,8,1.0,1.0,0.0,0.65,1.0,0.2692,5.0,1.0,1,0
+all,steered,"fills, A=0 (sensitivity)",26,8,0.7308,0.0,0.0,inf,0.25,0.2692,10.0,8.0,8,0
